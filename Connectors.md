@@ -1,5 +1,5 @@
-# Connectors
+# Introduction
 
-## Core Connectors
+# Core Connectors
 
-## Custom Connectors
+# Custom Connectors
